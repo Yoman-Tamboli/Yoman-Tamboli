@@ -45,7 +45,7 @@ passive_buff: "Powered by Linux terminals and anime."
 
 </td>
 <td width="38%" align="center">
-<img src="https://media1.tenor.com/m/3WtEv53EpeEAAAAC/rimuru-rimuru-tempest.gif" width="250" alt="Rimuru Tempest GIF" />
+<img src="https://media1.tenor.com/m/ajHV0O5APUMAAAAC/rimuru-rimuru-tempest.gif" width="250" alt="Rimuru Tempest GIF" />
 </td>
 </tr>
 </table>
@@ -87,5 +87,5 @@ passive_buff: "Powered by Linux terminals and anime."
 <br/>
 
 <div align="center">
-  <img src="https://media1.tenor.com/m/ajHV0O5APUMAAAAC/rimuru-rimuru-tempest.gif" width="220" alt="Rimuru Footer GIF" />
+  <img src="https://media1.tenor.com/m/3WtEv53EpeEAAAAC/rimuru-rimuru-tempest.gif" width="220" alt="Rimuru Footer GIF" />
 </div>
