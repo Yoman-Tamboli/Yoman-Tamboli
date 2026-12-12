@@ -45,7 +45,7 @@ passive_buff: "Powered by Linux terminals and anime."
 
 </td>
 <td width="38%" align="center">
-<img src="https://media1.tenor.com/m/d3aqVkS4LiQAAAAC/that-time-i-got-reincarnated-as-a-slime-reincarnated-as-a-slime.gif" width="250" alt="Rimuru Tempest GIF" />
+<img src="https://media1.tenor.com/m/d3aqVkS4LiQAAAAC/that-time-i-got-reincarnated-as-a-slime-reincarnated-as-a-slime.gif](https://media1.tenor.com/m/d3aqVkS4LiQAAAAC/that-time-i-got-reincarnated-as-a-slime-reincarnated-as-a-slime.gif" width="250" alt="Rimuru Tempest GIF" />
 </td>
 </tr>
 </table>
