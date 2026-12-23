@@ -63,7 +63,7 @@ passive_buff: "Powered by Linux terminals and anime."
 ### 🏆 Rank Progression (Road to SSS)
 
 - [x] **Rank F ➔ E:** Linux CLI, Bash Scripting, `cron` Automation & Discord Webhooks (`linux-health-monitor`)
-- [ ] **Rank D:** AWS EC2 Provisioning, Nginx Web Server & Automated Cloud Backups
+- [x] **Rank D:➔ AWS EC2 Provisioning, Nginx Web Server & Automated Cloud Backups
 - [ ] **Rank C:** Containerization & Multi-Service Apps with Docker & Docker Compose
 - [ ] **Rank B:** Automated CI/CD Pipelines & Testing with GitHub Actions
 - [ ] **Rank A:** Infrastructure as Code (Terraform) & Cloud Networking (VPC, Subnets, Load Balancers)
@@ -76,7 +76,7 @@ passive_buff: "Powered by Linux terminals and anime."
 ### 📊 Live Adventurer Stats
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Current_Rank-E--Rank_(Linux_Automator)-0e4c92?style=for-the-badge&logo=linux&logoColor=00f5ff" alt="Current Adventurer Rank" />
+  <img src="https://img.shields.io/badge/Current_Rank-D--RANK_(CLOUD PROVISIONER)-0e4c92?style=for-the-badge&logo=linux&logoColor=00f5ff" alt="Current Adventurer Rank" />
   <br/><br/>
   <img src="https://github-readme-stats.vercel.app/api?username=Yoman-Tamboli&show_icons=true&hide_rank=true&custom_title=Yoman%27s+Adventurer+Stats&bg_color=0d1117&title_color=00f5ff&icon_color=00f5ff&text_color=c9d1d9&border_color=00f5ff" alt="Yoman's Adventurer Stats" />
 </div>
