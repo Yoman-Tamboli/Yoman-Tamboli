@@ -28,7 +28,7 @@ guild: Cloud & DevOps Engineering
 base: Mumbai, India
 education: Final-Year B.E. IT Student
 
-current_rank: "E-Rank (Linux Automator)"
+current_rank: "D-Rank (Cloud Provisioner)"
 target_rank: "SSS / Divine Cloud Architect"
 
 active_skills:
@@ -38,7 +38,8 @@ active_skills:
   - AWS Fundamentals (EC2, S3, EBS/LVM)
 
 next_quest:
-  - AWS EC2 + Nginx Deployment & Automated Backups
+  - Docker & Docker Compose
+  - Containerized Multi-Service Applications
 
 passive_buff: "Powered by Linux terminals and anime."
 ```
